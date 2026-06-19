@@ -1,0 +1,31 @@
+<?php
+
+namespace {{ namespace }};
+
+readonly class {{ class }}
+{
+    /**
+     * Create a new DTO instance.
+     */
+    public function __construct(
+        // public string $name,
+    ) {}
+
+    /**
+     * Create DTO from an array.
+     */
+    public static function fromArray(array $data): self
+    {
+        return new self(
+            // name: $data['name'],
+        );
+    }
+
+    /**
+     * Convert DTO to an array.
+     */
+    public function toArray(): array
+    {
+        return get_object_vars($this);
+    }
+}

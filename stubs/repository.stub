@@ -1,0 +1,17 @@
+<?php
+
+namespace {{ namespace }};
+
+{{ interfaceImport }}
+{{ modelImport }}
+
+class {{ class }} {{ implements }}
+{
+    /**
+     * Create a new repository instance.
+     */
+    public function __construct({{ constructorParams }})
+    {
+        //
+    }
+}
